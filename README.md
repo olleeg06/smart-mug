@@ -240,8 +240,7 @@ alc=...
 smart-mug/
 ├── smart.cpp
 ├── README.md
-└── docs/
-    └── smart mug.pdf
+└── smart mug.pdf
 ```
 
 ## Как загрузить прошивку
